@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+client/dist/
+coverage/
+*.tsbuildinfo
+
+# Generated Prisma client
+src/generated/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Private uploaded documents
+private_uploads/
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
